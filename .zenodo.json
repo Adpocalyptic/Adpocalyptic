@@ -1,0 +1,23 @@
+{
+  "title": "Adpocalyptic",
+  "description": "Ad's technical summary of this specification, schema, or software release does and who it is for.",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "Adpocalyptic",
+      "orcid": "0009-0007-7821-8586"
+    }
+  ],
+  "keywords": [
+    "open-standards",
+    "metadata",
+    "json-ld"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://adpocalyptic.neocities.org/about",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    }
+  ]
+}
