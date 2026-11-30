@@ -17,7 +17,8 @@ layout: default
 		 <img width="1024" height="1024" alt="horn jpg" src="https://github.com/user-attachments/assets/73949d9a-0840-4fb2-ab8a-7f8009b5d037" />
 
 >  © 2025 Adpocalyptic. All rights reserved. 
-  
+ 
+Currently AFK to deal with personal issues 
  
 <!--
 **Adpocalyptic/Adpocalyptic** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
