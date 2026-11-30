@@ -18,7 +18,7 @@ layout: default
 
 >  © 2025 Adpocalyptic. All rights reserved. 
  
-Currently AFK to deal with personal issues 
+Currently AFK after crisis to deal with personal issues 
  
 <!--
 **Adpocalyptic/Adpocalyptic** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
